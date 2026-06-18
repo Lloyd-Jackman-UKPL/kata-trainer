@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Internal filesDir/reference_videos/ accessible via FileProvider -->
+    <files-path name="reference_videos" path="reference_videos/" />
+</paths>
